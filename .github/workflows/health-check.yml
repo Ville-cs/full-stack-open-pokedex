@@ -1,7 +1,10 @@
 name: Health Check
 on:
-  schedule:
-    - cron: '32 18 * * *'
+  push:
+    branches:
+      - main
+  #schedule:
+  # - cron: '32 18 * * *'
 jobs:
   check_health:
     runs-on: ubuntu-latest

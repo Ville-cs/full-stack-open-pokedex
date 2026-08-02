@@ -17,3 +17,7 @@ Commits are pushed to development branches in GitHub that then read the commit m
 ## Deployed app
 
 https://full-stack-open-pokedex-sr1b.onrender.com/
+
+## Exercise 21 repo
+
+https://github.com/Ville-cs/fso-part11-exercise21
